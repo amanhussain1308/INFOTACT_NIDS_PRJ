@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Usage: sudo ./scripts/snort_console.sh <interface>
+Network_interface="${1:-enp0s3}"
+sudo snort -A console -q -c /etc/snort/snort.conf -i "Network_interface"
