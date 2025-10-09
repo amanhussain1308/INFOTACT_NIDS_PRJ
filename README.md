@@ -15,10 +15,10 @@ It includes:
 
 📍 Project Overview
 
-    -Target Machine (Ubuntu Server):** Runs Snort IDS
-    -Attacker Machine (Kali Linux):** Runs attack tools (Nmap, Hydra, Curl)
-    -Network Setup:** VMware, Bridged Network mode
-    -Detection Engine:** Snort 2.x (installed via apt)
+-Target Machine (Ubuntu Server):** Runs Snort IDS
+-Attacker Machine (Kali Linux):** Runs attack tools (Nmap, Hydra, Curl)
+-Network Setup:** VMware, Bridged Network mode
+-Detection Engine:** Snort 2.x (installed via apt)
 
    The goal is to configure Snort with **custom rules** to detect:  
     ✔️ ICMP Pings  
@@ -195,10 +195,10 @@ NIDS-Project/
 
  📸 Proof of Concept (PoC) — What to Capture
 
-   - Ubuntu Snort console showing alerts for each test (ICMP, Nmap, SSH, FTP)
-   - Attacker commands (Kali terminal) proving attack launched
-   - Snort logs in `/var/log/snort/alert`
-   - (Optional) PCAP file from tcpdump
+- Ubuntu Snort console showing alerts for each test (ICMP, Nmap, SSH, FTP)
+- Attacker commands (Kali terminal) proving attack launched
+- Snort logs in `/var/log/snort/alert`
+- (Optional) PCAP file from tcpdump
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -211,17 +211,17 @@ NIDS-Project/
 
  📝 Notes
 
-    - Replace `<INTERFACE>` with your Network Interface (e.g., `enp0s3` / `eth0`). Check with `ip addr or ifconfig`.
-    - Replace `<TARGET_IP>` with the Ubuntu VM IP.
-    - All rules use SIDs in the 1000000+ local range.
-    - This repo includes minimal helper scripts in `scripts/`.
+- Replace `<INTERFACE>` with your Network Interface (e.g., `enp0s3` / `eth0`). Check with `ip addr or ifconfig`.
+- Replace `<TARGET_IP>` with the Ubuntu VM IP.
+- All rules use SIDs in the 1000000+ local range.
+- This repo includes minimal helper scripts in `scripts/`.
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
  ⚖️ License
 
-     This project is licensed under the **MIT License**.  
-     Feel free to use, modify, and share with attribution.
+-This project is licensed under the **MIT License**.  
+-Feel free to use, modify, and share with attribution.
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
